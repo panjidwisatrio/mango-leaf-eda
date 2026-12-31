@@ -19,7 +19,7 @@ Analisis yang dilakukan:
 | Nama | NIM | Tugas |
 |------|-----|-------|
 | Panji Dwi Satrio | 103042680008 | **Penyedia data**: Section 1 Pendahuluan, tabel data final (`input/`), judul, tabel Data Kelompok, Lampiran 2 (foto observasi) |
-| _TODO_ | _TODO_ | **CLO 3, regresi linier**: Section 2 bagian A, video bagian regresi (±5 menit) |
+| Irsal Lazuard Izzatillah | 103042680004 | **CLO 3, regresi linier**: Section 2 bagian A, video bagian regresi (±5 menit) |
 | _TODO_ | _TODO_ | **CLO 4, EDA dan multivariabel**: Section 2 bagian B, video bagian EDA (±5 menit) |
 
 Bersama: Section 3 Kesimpulan, Referensi, penggabungan dan cek format laporan, Lampiran 1 (video YouTube publik, maks. 15 menit).
